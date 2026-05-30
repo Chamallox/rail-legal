@@ -5,37 +5,98 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy · Rail</title>
 <style>
-    :root { --paper:#F4F1EA; --ink:#1a1a1a; --muted:#6b6b6b; --hair:#dcd8cf; }
-    * { box-sizing:border-box; }
-    body { margin:0; background:var(--paper); color:var(--ink);
+    :root {
+      --paper:#FBFAF8;       /* Theme.paper  rgb(.984,.980,.973) */
+      --ink:#131210;         /* Theme.ink    rgb(.075,.071,.063) */
+      --ink-muted:#6B6661;   /* Theme.inkMuted rgb(.42,.40,.38) */
+      --ink-faint:#9E9893;   /* Theme.inkFaint rgb(.62,.60,.58) */
+      --hairline:#DBD9D4;    /* Theme.hairline rgb(.86,.85,.83) */
+      --surface:#F2F0EB;     /* Theme.surface rgb(.95,.94,.92) */
+    }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    html { -webkit-text-size-adjust:100%; }
+    body {
+      background:var(--paper); color:var(--ink);
       font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;
-      line-height:1.6; -webkit-font-smoothing:antialiased; }
-    main { max-width:640px; margin:0 auto; padding:64px 24px; }
-    a.back { font-size:12px; letter-spacing:0.12em; text-transform:uppercase;
-      color:var(--muted); text-decoration:none; }
-    a.back:hover { color:var(--ink); }
-    h1 { font-size:30px; font-weight:700; letter-spacing:-0.02em; margin:24px 0 4px; }
-    .updated { font-size:13px; color:var(--muted); margin:0 0 40px; }
-    h2 { font-size:16px; font-weight:600; margin:32px 0 6px; }
-    p { font-size:15px; color:var(--muted); margin:0 0 14px; }
-    a { color:var(--ink); }
+      line-height:1.65; -webkit-font-smoothing:antialiased;
+      text-rendering:optimizeLegibility;
+    }
+    main { max-width:680px; margin:0 auto; padding:72px 28px 96px; }
+
+    /* Back link — editorial label, mono-ish tracking */
+    .back {
+      display:inline-block; font-size:11px; letter-spacing:0.16em;
+      text-transform:uppercase; color:var(--ink-faint);
+      text-decoration:none; transition:color .15s;
+    }
+    .back:hover { color:var(--ink); }
+
+    /* Kicker — Theme.label small-caps tag */
+    .kicker {
+      margin-top:40px; font-size:11px; letter-spacing:0.22em;
+      text-transform:uppercase; color:var(--ink-faint);
+    }
+
+    /* Display title — Theme.display: italic serif */
+    h1 {
+      margin-top:10px;
+      font-family:Georgia,'Times New Roman',serif; font-style:italic;
+      font-weight:400; font-size:44px; line-height:1.08;
+      letter-spacing:-0.01em; color:var(--ink);
+    }
+
+    /* Updated stamp — Theme.mono metadata */
+    .updated {
+      margin-top:18px; font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+      font-size:11px; letter-spacing:0.04em; color:var(--ink-faint);
+    }
+
+    /* Hairline rule */
+    .rule { height:1px; background:var(--hairline); margin:32px 0; border:0; }
+
+    /* Section headers — Theme.serif (upright serif, sheet-title feel) */
+    h2 {
+      font-family:Georgia,'Times New Roman',serif; font-weight:400;
+      font-size:21px; letter-spacing:-0.005em; color:var(--ink);
+      margin-top:36px;
+    }
+    /* mono index before each section header, like the app's "— 05" tags */
+    h2 .idx {
+      font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+      font-style:normal; font-size:12px; letter-spacing:0.04em;
+      color:var(--ink-faint); margin-right:10px;
+    }
+
+    p { margin-top:12px; font-size:15px; color:var(--ink-muted); }
+    p.lede { font-size:16px; color:var(--ink); margin-top:24px; }
+
+    a { color:var(--ink); text-decoration:none; border-bottom:1px solid var(--hairline); }
+    a:hover { border-bottom-color:var(--ink); }
+
+    footer {
+      margin-top:64px; padding-top:24px; border-top:1px solid var(--hairline);
+      font-size:11px; letter-spacing:0.16em; text-transform:uppercase;
+      color:var(--ink-faint);
+    }
 </style>
 </head>
 <body>
 <main>
 <a class="back" href="./index.html">&larr; Rail</a>
-<h1>Privacy Policy</h1>
+<p class="kicker">Always yours</p>
+<h1>Privacy</h1>
 <p class="updated">Last updated May 31, 2026</p>
-<p>Rail keeps your wardrobe private by default. This policy explains what the app stores and confirms that your wardrobe never leaves your device.</p>
-<h2>Everything stays on your device</h2>
+<hr class="rule">
+<p class="lede">Rail keeps your wardrobe private by default. This policy explains what the app stores and confirms that your wardrobe never leaves your device.</p>
+<h2><span class="idx">01</span>Everything stays on your device</h2>
 <p>Your photos and item details are stored locally on your device. Background removal runs on-device. Nothing about your wardrobe is uploaded to any server &mdash; Rail has no account system and no cloud storage.</p>
-<h2>Purchases</h2>
+<h2><span class="idx">02</span>Purchases</h2>
 <p>Rail Pro is sold through Apple&rsquo;s In-App Purchase system. Payment and subscription management are handled entirely by Apple; Rail never sees your payment details. We use RevenueCat to confirm your purchase status.</p>
-<h2>What we don&rsquo;t do</h2>
+<h2><span class="idx">03</span>What we don&rsquo;t do</h2>
 <p>No third-party advertising trackers. We don&rsquo;t sell your data. Rail has no social feed and no behavioral profiling.</p>
-<h2>Contact</h2>
-<p>Questions about your privacy? Email <a href="mailto:PLACEHOLDER_SUPPORT_EMAIL">PLACEHOLDER_SUPPORT_EMAIL</a>.</p>
-
+<h2><span class="idx">04</span>Contact</h2>
+<p>Questions about your privacy? Email <a href="mailto:francois@nomi.so">francois@nomi.so</a>.</p>
+<footer>Rail</footer>
 </main>
 </body>
 </html>

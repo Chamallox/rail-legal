@@ -5,37 +5,98 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Terms · Rail</title>
 <style>
-    :root { --paper:#F4F1EA; --ink:#1a1a1a; --muted:#6b6b6b; --hair:#dcd8cf; }
-    * { box-sizing:border-box; }
-    body { margin:0; background:var(--paper); color:var(--ink);
+    :root {
+      --paper:#FBFAF8;       /* Theme.paper  rgb(.984,.980,.973) */
+      --ink:#131210;         /* Theme.ink    rgb(.075,.071,.063) */
+      --ink-muted:#6B6661;   /* Theme.inkMuted rgb(.42,.40,.38) */
+      --ink-faint:#9E9893;   /* Theme.inkFaint rgb(.62,.60,.58) */
+      --hairline:#DBD9D4;    /* Theme.hairline rgb(.86,.85,.83) */
+      --surface:#F2F0EB;     /* Theme.surface rgb(.95,.94,.92) */
+    }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    html { -webkit-text-size-adjust:100%; }
+    body {
+      background:var(--paper); color:var(--ink);
       font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;
-      line-height:1.6; -webkit-font-smoothing:antialiased; }
-    main { max-width:640px; margin:0 auto; padding:64px 24px; }
-    a.back { font-size:12px; letter-spacing:0.12em; text-transform:uppercase;
-      color:var(--muted); text-decoration:none; }
-    a.back:hover { color:var(--ink); }
-    h1 { font-size:30px; font-weight:700; letter-spacing:-0.02em; margin:24px 0 4px; }
-    .updated { font-size:13px; color:var(--muted); margin:0 0 40px; }
-    h2 { font-size:16px; font-weight:600; margin:32px 0 6px; }
-    p { font-size:15px; color:var(--muted); margin:0 0 14px; }
-    a { color:var(--ink); }
+      line-height:1.65; -webkit-font-smoothing:antialiased;
+      text-rendering:optimizeLegibility;
+    }
+    main { max-width:680px; margin:0 auto; padding:72px 28px 96px; }
+
+    /* Back link — editorial label, mono-ish tracking */
+    .back {
+      display:inline-block; font-size:11px; letter-spacing:0.16em;
+      text-transform:uppercase; color:var(--ink-faint);
+      text-decoration:none; transition:color .15s;
+    }
+    .back:hover { color:var(--ink); }
+
+    /* Kicker — Theme.label small-caps tag */
+    .kicker {
+      margin-top:40px; font-size:11px; letter-spacing:0.22em;
+      text-transform:uppercase; color:var(--ink-faint);
+    }
+
+    /* Display title — Theme.display: italic serif */
+    h1 {
+      margin-top:10px;
+      font-family:Georgia,'Times New Roman',serif; font-style:italic;
+      font-weight:400; font-size:44px; line-height:1.08;
+      letter-spacing:-0.01em; color:var(--ink);
+    }
+
+    /* Updated stamp — Theme.mono metadata */
+    .updated {
+      margin-top:18px; font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+      font-size:11px; letter-spacing:0.04em; color:var(--ink-faint);
+    }
+
+    /* Hairline rule */
+    .rule { height:1px; background:var(--hairline); margin:32px 0; border:0; }
+
+    /* Section headers — Theme.serif (upright serif, sheet-title feel) */
+    h2 {
+      font-family:Georgia,'Times New Roman',serif; font-weight:400;
+      font-size:21px; letter-spacing:-0.005em; color:var(--ink);
+      margin-top:36px;
+    }
+    /* mono index before each section header, like the app's "— 05" tags */
+    h2 .idx {
+      font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+      font-style:normal; font-size:12px; letter-spacing:0.04em;
+      color:var(--ink-faint); margin-right:10px;
+    }
+
+    p { margin-top:12px; font-size:15px; color:var(--ink-muted); }
+    p.lede { font-size:16px; color:var(--ink); margin-top:24px; }
+
+    a { color:var(--ink); text-decoration:none; border-bottom:1px solid var(--hairline); }
+    a:hover { border-bottom-color:var(--ink); }
+
+    footer {
+      margin-top:64px; padding-top:24px; border-top:1px solid var(--hairline);
+      font-size:11px; letter-spacing:0.16em; text-transform:uppercase;
+      color:var(--ink-faint);
+    }
 </style>
 </head>
 <body>
 <main>
 <a class="back" href="./index.html">&larr; Rail</a>
-<h1>Terms of Service</h1>
+<p class="kicker">The fine print</p>
+<h1>Terms</h1>
 <p class="updated">Last updated May 31, 2026</p>
-<p>Rail is an app for photographing and organizing your wardrobe. By using Rail you agree to these terms. They are intentionally short and plain.</p>
-<h2>Your content</h2>
+<hr class="rule">
+<p class="lede">Rail is an app for photographing and organizing your wardrobe. By using Rail you agree to these terms. They are intentionally short and plain.</p>
+<h2><span class="idx">01</span>Your content</h2>
 <p>The photos and items you add are yours. They are stored on your device. You grant Rail only the permissions needed to store them, remove their backgrounds, and display them back to you.</p>
-<h2>Subscriptions</h2>
+<h2><span class="idx">02</span>Subscriptions</h2>
 <p>Rail Pro is offered as an auto-renewing weekly subscription with an optional free trial, and as a one-time lifetime purchase. Subscriptions renew until cancelled; you can manage or cancel anytime in your App Store account settings. Payment is charged through Apple, subject to the App Store terms.</p>
-<h2>Acceptable use</h2>
+<h2><span class="idx">03</span>Acceptable use</h2>
 <p>Don&rsquo;t use Rail to store unlawful content or to infringe anyone else&rsquo;s rights.</p>
-<h2>Contact</h2>
-<p>Questions about these terms? Email <a href="mailto:PLACEHOLDER_SUPPORT_EMAIL">PLACEHOLDER_SUPPORT_EMAIL</a>.</p>
-
+<h2><span class="idx">04</span>Contact</h2>
+<p>Questions about these terms? Email <a href="mailto:francois@nomi.so">francois@nomi.so</a>.</p>
+<footer>Rail</footer>
 </main>
 </body>
 </html>
